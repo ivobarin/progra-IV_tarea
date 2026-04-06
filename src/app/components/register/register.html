@@ -1,0 +1,14 @@
+<div class="register-overlay">
+    <div class="container">
+        <dialog class="dialog-content" open>
+            <button class="button-close" (click)="closeRegister()">X</button>
+            <form method="dialog" class="form">
+                <div class="title">Registrate,<br><span>Ingresa tus datos</span></div>
+                <input type="text" placeholder="Nombre" name="name" class="input">
+                <input type="email" placeholder="Email" name="email" class="input">
+                <input type="password" placeholder="Contraseña" name="password" class="input">
+                <button class="button-confirm" (click)="closeRegister()">Registrarse →</button>
+            </form>
+        </dialog>
+    </div>
+</div>

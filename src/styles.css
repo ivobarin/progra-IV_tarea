@@ -1,1 +1,28 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@500&display=swap');
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  interpolate-size: allow-keywords;
+}
+
+
+:root {
+  --white: #faf0e4;
+  --black: rgb(26, 26, 26);
+  --grey: #7e7e7e;
+}
+
+body {
+  font-family: 'Bitter', serif;
+  color: var(--black);
+  font-size: 14px;
+  background-color: var(--white);
+}

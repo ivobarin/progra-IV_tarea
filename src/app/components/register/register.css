@@ -1,0 +1,90 @@
+.register-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.container {
+  --main-color: #323232;
+  --bg-color: lightgray;
+  --bg-color-sub: #f0f0f0;
+  --font-color: #333;
+  --font-color-sub: #666;
+}
+
+.button-close {
+  transform: scale(.8);
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: var(--bg-color);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--font-color);
+}
+
+.title span {
+  color: var(--font-color-sub);
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.input {
+  width: 250px;
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid var(--main-color);
+  background-color: var(--bg-color-sub);
+  box-shadow: 4px 4px var(--main-color);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--font-color);
+  padding: 5px 10px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: none; 
+  color: var(--font-color);
+}
+
+button {
+  font-family: inherit;
+  background-color: var(--main-color);
+  color: var(--bg-color);
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
